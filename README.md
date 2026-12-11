@@ -6,8 +6,11 @@ Aquest repositori conté els fitxers del meu projecte web,
 desenvolupat amb HTML, CSS i JavaScript.
 ## Continguts
 - index.html
-- css/styles.css
-- img/
+- assets/img
+- assets/js
+- assets/css
+- assets/scss
+- assets/vendor
 
 ## Publicació
 La pàgina web està publicada mitjançant GitHub Pages.
