@@ -6,6 +6,7 @@ Aquest repositori conté els fitxers del meu projecte web,
 desenvolupat amb HTML, CSS i JavaScript.
 ## Continguts
 - index.html
+- forms
 - assets/img
 - assets/js
 - assets/css
